@@ -1,1 +1,1 @@
-Welcome to the NanoEVB-X1 wiki!
+Welcome to the wiki!
