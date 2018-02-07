@@ -8,10 +8,14 @@ On Linux, type
 
     `lspci | grep Xilinx`
 
-and you should see `Serial controller: Xilinx Corporation Device 7021`
+and you should see 
+
+`Serial controller: Xilinx Corporation Device 7021`
 
 Also, the JTAG cable is implemented via FTDI USB chip. type:
 
     `lsusb | grep 0403:6015`
 
-and you should see `ID 0403:6015 Future Technology Devices International, Ltd Bridge(I2C/SPI/UART/FIFO)`
+and you should see 
+
+`ID 0403:6015 Future Technology Devices International, Ltd Bridge(I2C/SPI/UART/FIFO)`
