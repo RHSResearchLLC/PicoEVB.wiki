@@ -2,7 +2,7 @@ Vivado doesn't automatically recognize the JTAG cable built into the PicoEVB. Vi
 
 See the links below for setting up the cable driver daemon.
 
-Linux instructions: <https://github.com/RHSResearchLLC/xvcd/tree/master/linux>
+"Linux instructions":https://github.com/RHSResearchLLC/xvcd/tree/master/linux
 
-Windows instructions: <https://github.com/RHSResearchLLC/xvcd/tree/master/win>
+"Windows instructions":https://github.com/RHSResearchLLC/xvcd/tree/master/win
 
